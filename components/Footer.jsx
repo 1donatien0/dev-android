@@ -21,6 +21,7 @@ export default function Footer() {
             <p className={styles.credits}>Conçu et rédigé par Donatien Byakombe</p>
             <p className={styles.credits}>Livre de référence : Neil Smyth, <em>Android Studio Meerkat Essentials – Kotlin Edition</em>, Payload Media, 2025</p>
             <p className={styles.credits}>Captures d'écran et schémas : developer.android.com (licence CC BY 2.5)</p>
+            <p className={styles.credits}>Gabarit développé par Jonathan Wilkie | Design par Catherine Wilkie</p>
         </div>
     </footer>
 }
